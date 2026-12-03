@@ -38,7 +38,8 @@ const isOwnerPath = useLocation().pathname.startsWith('/owner');
       </Routes>
 
       {!isOwnerPath && <Footer />}
-          
+
+      
     </>
   )
 }
