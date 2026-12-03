@@ -57,6 +57,7 @@ const Testimonial = () => {
                 .fill(0)
                 .map((_, index) => (
                     <img key={index} src={assets.star_icon} alt="star_icon" />
+
                   
                 ))}
             </div>
