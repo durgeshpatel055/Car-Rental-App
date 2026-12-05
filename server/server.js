@@ -20,7 +20,7 @@ await connectDB()
 app.use(cors());
 app.use(express.json());
 
-app.get('/', (req,res) => res.send("Server is running"))
+app.get('/', (req, res) => res.send("Server is running"))
 app.use('/api/user', userRouter)  //uupdated user Routes
 app.use('/api/owner', ownerRouter)
 
