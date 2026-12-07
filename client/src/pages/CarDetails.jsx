@@ -52,6 +52,7 @@ const CarDetails = () => {
                 ))}
              </div>
 
+
                
            {/* description */}
            <div>
