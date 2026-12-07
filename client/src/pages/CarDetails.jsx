@@ -53,6 +53,7 @@ const CarDetails = () => {
                 ))}
              </div>
 
+               
            {/* description */}
            <div>
              <h1 className='text-xl font-medium mb-3' >Description</h1>
